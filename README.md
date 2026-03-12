@@ -16,11 +16,7 @@ npx create-fastpress
 
 That's it! The CLI will guide you through the setup process interactively.
 
-<!-- 
-## 📺 Demo
-
-[Add your GIF or screenshot here]
--->
+![fastpress-cli](resources/fastpress-cli.gif)
 
 ## ✨ Features
 

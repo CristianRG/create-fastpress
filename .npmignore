@@ -1,0 +1,29 @@
+# Exclude everything by default
+*
+
+# Include only what's needed for the package
+!dist/**
+!src/template/**
+!package.json
+!README.md
+!LICENSE
+!CHANGELOG.md
+
+# Explicitly exclude these even if matched above
+node_modules/
+.git/
+.gitignore
+tsconfig.json
+pnpm-lock.yaml
+*.log
+*.tgz
+.DS_Store
+.vscode/
+.idea/
+coverage/
+.nyc_output/
+*.test.ts
+*.spec.ts
+__tests__/
+test/
+tests/

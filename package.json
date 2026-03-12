@@ -1,0 +1,60 @@
+{
+  "name": "create-fastpress",
+  "version": "1.2.0",
+  "description": "Official CLI for FastPress, the simple and fast backend framework for building backend applications with TypeScript and Prisma.",
+  "main": "dist/index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CristianRG/create-fastpress.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CristianRG/create-fastpress/issues"
+  },
+  "homepage": "https://github.com/CristianRG/create-fastpress#readme",
+  "scripts": {
+    "build": "tsc && tsc-alias",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build",
+    "pack:check": "npm pack --dry-run"
+  },
+  "bin": {
+    "create-fastpress": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "src/template",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "fastpress",
+    "cli",
+    "typescript",
+    "prisma",
+    "api",
+    "backend",
+    "framework",
+    "scaffold",
+    "generator",
+    "create-app",
+    "boilerplate"
+  ],
+  "type": "module",
+  "author": "Cristian Alexander Rizo Gómez",
+  "license": "MIT",
+  "packageManager": "pnpm@10.25.0",
+  "devDependencies": {
+    "@types/node": "25.3.0",
+    "tsc-alias": "1.8.16",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "@clack/prompts": "1.0.1",
+    "chalk": "5.6.2",
+    "commander": "14.0.3"
+  }
+}

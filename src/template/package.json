@@ -1,0 +1,23 @@
+{
+  "name": "my-fastpress-app",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "nodemon --watch src --ext ts --exec \"npm run build && npm start\"",
+    "setup": "npx prisma migrate dev --name init && npx prisma generate"
+  },
+  "dependencies": {
+    "@cristianrg/fastpress": "^1.2.0",
+    "@prisma/client": ">=5.0.0",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "prisma": ">=5.0.0",
+    "typescript": "^5.9.3",
+    "nodemon": "^3.1.11"
+  }
+}
